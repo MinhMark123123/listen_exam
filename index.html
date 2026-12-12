@@ -1,0 +1,426 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Luyện nghe Aptis 15 đề</title>
+<meta name="claude:search" content="Trang luyện đề Aptis Listening gồm 15 đề, mỗi đề 17 câu: làm bài trắc nghiệm có chấm điểm, ghép cặp câu 14, chọn Man/Woman/Both câu 15 và câu nghe dài 16–17. Có bảng câu trùng và câu gần giống giữa các đề, bảng học nhanh đáp án, flashcard ôn câu sai và mẹo đoán nhanh. Giao diện kiểu tờ đề thi với bút dạ quang vàng đánh dấu đáp án.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#ffffff,#0d1230);--ink:light-dark(#111633,#eef0ff);--mute:light-dark(#5a6080,#a7acd0);
+--blue:#2747ff;--blue2:light-dark(#e9ecff,#1a2150);--hl:#ffe14d;--hlink:#2a2400;
+--ok:light-dark(#0a8a4a,#4fe08f);--bad:light-dark(#d4203a,#ff6b81);--line:light-dark(#dfe2f2,#2a3160);--card:light-dark(#f6f7ff,#141a40)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Be Vietnam Pro",system-ui,sans-serif;overflow-x:clip}
+.band{padding-block:clamp(24px,4vw,56px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+header{background:var(--blue);color:#fff}
+header .band{padding-bottom:0}
+h1{font-size:clamp(32px,5vw,50px);line-height:1.05;margin:0 0 10px;font-weight:800}
+h2{font-size:clamp(24px,3.2vw,34px);line-height:1.1;margin:0 0 14px;font-weight:800}
+h3{font-size:19px;margin:0 0 8px}
+header p{margin:0;max-width:62ch;opacity:.92}
+.figs{display:flex;flex-wrap:wrap;gap:12px 36px;margin:22px 0 0}
+.figs b{display:block;font-size:clamp(28px,4vw,40px);line-height:1}
+.figs span{font-size:14px;opacity:.85}
+nav{display:flex;gap:6px;overflow-x:auto;margin-top:24px;padding-bottom:0}
+nav a{flex:none;color:#fff;text-decoration:none;padding:12px 16px;border-radius:12px 12px 0 0;font-weight:600;min-height:44px}
+nav a.on{background:var(--bg);color:var(--ink)}
+nav a:focus-visible,button:focus-visible,select:focus-visible,input:focus-visible{outline:3px solid var(--hl);outline-offset:2px}
+mark{background:var(--hl);color:var(--hlink);padding:0 .2em;border-radius:3px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,210px),1fr));gap:14px}
+.ex{display:block;text-decoration:none;color:inherit;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px;min-height:44px}
+.ex:hover{border-color:var(--blue)}
+.ex b{font-size:20px}
+.meter{height:8px;background:var(--line);border-radius:4px;margin-top:10px;overflow:hidden}
+.meter i{display:block;height:100%;background:var(--blue)}
+.small{font-size:14px;color:var(--mute)}
+button,select,input{font:inherit;font-size:16px}
+button{min-height:44px;border-radius:10px;border:1px solid var(--line);background:var(--card);color:var(--ink);padding:8px 14px;cursor:pointer;text-align:left}
+button.pri{background:var(--blue);color:#fff;border-color:var(--blue);font-weight:600}
+select,input[type=search]{min-height:44px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--ink);padding:8px 10px;width:100%}
+.bar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:0 0 18px}
+.bar label{display:flex;gap:8px;align-items:center;min-height:44px;cursor:pointer}
+.bar input[type=checkbox]{width:20px;height:20px}
+.q{border-top:1px solid var(--line);padding:18px 0}
+.q .num{display:inline-block;min-width:2.2em;font-weight:800;color:var(--blue)}
+:root[data-theme=dark] .q .num{color:#8fa0ff}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]) .q .num{color:#8fa0ff}}
+.opts{display:grid;gap:8px;margin-top:10px;max-width:720px}
+.opts button.sel{border-color:var(--blue);box-shadow:inset 0 0 0 2px var(--blue)}
+.opts button.right,.mwb button.right{background:var(--hl);color:var(--hlink);border-color:#d9bb00}
+.opts button.wrong,.mwb button.wrong{border-color:var(--bad);box-shadow:inset 0 0 0 2px var(--bad)}
+.note{font-size:14px;margin-top:8px;padding:8px 12px;border-radius:8px;background:var(--blue2)}
+.row{display:grid;grid-template-columns:5.5em minmax(0,1fr);gap:10px;align-items:center;margin-top:8px;max-width:720px}
+.st{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:8px 14px;align-items:center;padding:8px 0;border-bottom:1px dashed var(--line)}
+@media(max-width:560px){.st{grid-template-columns:1fr}}
+.mwb{display:flex;gap:6px}
+.mwb button{min-width:52px;text-align:center;font-weight:600}
+.mwb button.sel{border-color:var(--blue);box-shadow:inset 0 0 0 2px var(--blue)}
+.ok{color:var(--ok);font-weight:600}.bad{color:var(--bad);font-weight:600}
+.score{position:sticky;bottom:0;background:var(--bg);border-top:2px solid var(--blue);padding:12px 0;display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between;z-index:2}
+.score b{font-size:24px}
+.grp{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px;margin-bottom:14px}
+.tag{display:inline-block;font-size:13px;font-weight:600;border-radius:20px;padding:2px 10px;margin-right:6px;background:var(--hl);color:var(--hlink)}
+.tag.sim{background:var(--blue);color:#fff}
+.grp ul{margin:8px 0 0;padding-left:20px}
+.grp li{margin:4px 0}
+.cols{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,360px),1fr));gap:14px}
+.sheet{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px}
+.sheet ol{margin:0;padding-left:28px}
+.sheet li{margin:3px 0}
+.sheet .k{color:var(--mute)}
+.pat{font-weight:800;letter-spacing:.12em;font-size:20px}
+.flash{max-width:720px;margin:0 auto;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:clamp(18px,4vw,34px);min-height:280px;display:flex;flex-direction:column;gap:14px}
+.flash .front{font-size:clamp(19px,2.6vw,24px);font-weight:600;line-height:1.35}
+.flash .ans{font-size:clamp(20px,2.8vw,26px)}
+.fbtn{display:flex;flex-wrap:wrap;gap:10px;margin-top:auto}
+.tips{display:grid;gap:18px}
+.tip{border-left:6px solid var(--blue);padding:4px 0 4px 16px}
+.tip p{margin:6px 0;max-width:72ch}
+.hbar{display:grid;grid-template-columns:7.5em minmax(0,1fr) 3em;gap:10px;align-items:center;margin:6px 0;max-width:620px}
+.hbar div{height:22px;background:var(--line);border-radius:6px;overflow:hidden}
+.hbar i{display:block;height:100%;background:var(--blue)}
+.hbar i.hl{background:var(--hl)}
+.steps{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,240px),1fr));gap:14px;margin-top:8px}
+.steps div{background:var(--blue);color:#fff;border-radius:14px;padding:16px}
+.steps b{display:block;font-size:22px}
+[hidden]{display:none!important}
+@media (prefers-reduced-motion:no-preference){button{transition:background .12s}}
+</style>
+</head>
+<body>
+<header>
+ <div class="band"><div class="wrap">
+  <h1>Luyện nghe Aptis · 15 đề</h1>
+  <p>Làm đề, xem câu trùng giữa các đề, học nhanh đáp án và ôn lại câu sai. Đáp án <mark>tô vàng</mark> giống trong tài liệu gốc.</p>
+  <div class="figs" id="figs"></div>
+  <nav id="nav">
+   <a href="#lam-de">Làm đề</a>
+   <a href="#trung">Câu trùng</a>
+   <a href="#hoc-nhanh">Học nhanh</a>
+   <a href="#flash">Flashcard</a>
+   <a href="#meo">Mẹo đoán nhanh</a>
+  </nav>
+ </div></div>
+</header>
+<main class="band"><div class="wrap" id="app"></div></main>
+
+<script>
+{
+const D = {"exams": [{"id": "L1", "title": "Đề 1", "p1": [{"n": 1, "q": "What is not original?", "opts": ["Furniture", "Door", "Window"], "a": 0, "note": ""}, {"n": 2, "q": "Talking about lack of satisfaction at work. What does she suggest as a solution to this problem?", "opts": ["quit the job", "ask for a salary increase", "request a transfer"], "a": 2, "note": ""}, {"n": 3, "q": "Jorge and Jose. When will they meet?", "opts": ["7.30pm", "6.30pm", "9.30pm"], "a": 1, "note": ""}, {"n": 4, "q": "Where does Anna go for a walk every morning?", "opts": ["The park", "The river", "College"], "a": 2, "note": ""}, {"n": 5, "q": "How many seats do they need?", "opts": ["10", "20", "30"], "a": 1, "note": ""}, {"n": 6, "q": "A girl is phoning a staff about something she forgot at the cafe. Where did she put it?", "opts": ["On the sofa", "In the corner", "On the table"], "a": 1, "note": ""}, {"n": 7, "q": "How long does she cycle for?", "opts": ["35 minutes", "45 minutes", "30 minutes"], "a": 0, "note": ""}, {"n": 8, "q": "When is the meeting?", "opts": ["On Thursday morning", "On Wednesday morning", "On Tuesday morning"], "a": 2, "note": "Trong PDF có dòng lẻ 'On Thursday morning' bên dưới, nhưng ô tô vàng là Tuesday → web theo Tuesday. Nên kiểm tra lại."}, {"n": 9, "q": "What time does she meet her child?", "opts": ["Seven o’clock", "Three o'clock", "Two o’clock"], "a": 1, "note": ""}, {"n": 10, "q": "What colour is Jack's house?", "opts": ["Red", "Black", "Green"], "a": 0, "note": ""}, {"n": 11, "q": "Which country does the class study this term?", "opts": ["France", "Italy", "Germany"], "a": 0, "note": ""}, {"n": 12, "q": "What are they going to change?", "opts": ["Windows", "Doors", "Gate"], "a": 0, "note": ""}, {"n": 13, "q": "What does she like to do in her free time?", "opts": ["Jogging", "Swimming", "Drawing"], "a": 2, "note": ""}], "q14": {"topic": "Prefer studying (cách thích học)", "answers": ["In various places", "In a quiet place", "With music", "Late at night"], "note": "PDF không có lời thoại, đáp án lấy theo danh sách trong đề."}, "q15": {"topic": "Local cultural center", "statements": ["Exhibitions should be different and diverse", "Traditional customs are gradually losing their significance", "Local festivals will disappear soon in the near future", "Schools are important to shaping future generations"], "answers": ["W", "B", "M", "M"], "note": "Man nói trước: W-B-M-M"}, "long": [{"n": 16, "topic": "Work from home", "subs": [{"q": "How does she feel about working from home?", "opts": ["It wasn't as good as she expected", "There are no distractions", "Video calls are superior to face-to-face conversation"], "a": 0}, {"q": "According to the speaker, working from home:", "opts": ["Needs a big home office", "Does not require self-motivation", "It depends on your situation and personality"], "a": 2}]}, {"n": 17, "topic": "A financial advisor – personal finances", "subs": [{"q": "What does the speaker say about managing personal finances?", "opts": ["Spend less on non-essential items", "Organize their resources more effectively", "Rely on online budgeting tools"], "a": 1}, {"q": "What does the speaker suggest for improving financial management?", "opts": ["Invest in more financial apps", "Avoid talking about money with friends", "Seek advice from someone who is experienced"], "a": 2}]}]}, {"id": "L2", "title": "Đề 2", "p1": [{"n": 1, "q": "What day is the new appointment?", "opts": ["Thursday 13th", "Tuesday 13th", "Wednesday 10th"], "a": 0, "note": ""}, {"n": 2, "q": "What does the man drink?", "opts": ["Water and iced tea", "Water", "Iced tea"], "a": 2, "note": ""}, {"n": 3, "q": "When does she usually write?", "opts": ["In the evenings", "In the afternoon", "In the mornings"], "a": 1, "note": ""}, {"n": 4, "q": "How is the man going to travel to the city?", "opts": ["by train", "by car", "by bus"], "a": 0, "note": ""}, {"n": 5, "q": "What does she usually do on Saturdays?", "opts": ["plays sport", "goes to the park", "sees her family"], "a": 2, "note": ""}, {"n": 6, "q": "What does the professor ask his student to do?", "opts": ["Do research", "Make a report", "Speak at the conference"], "a": 2, "note": ""}, {"n": 7, "q": "What was the man's favorite subject?", "opts": ["Homework", "History classes", "Teachers"], "a": 1, "note": ""}, {"n": 8, "q": "Where is she going?", "opts": ["The south", "The north", "The east"], "a": 0, "note": ""}, {"n": 9, "q": "How many new houses are going to be built?", "opts": ["1000", "2000", "3000"], "a": 1, "note": ""}, {"n": 10, "q": "What is the writer's first job?", "opts": ["chef", "reporter", "teacher"], "a": 2, "note": ""}, {"n": 11, "q": "What does he want his colleague to do?", "opts": ["Send him the notes", "having the meeting without him", "Move the meeting"], "a": 1, "note": ""}, {"n": 12, "q": "When does the meeting start?", "opts": ["9.15", "10.15", "10.30"], "a": 1, "note": ""}, {"n": 13, "q": "Why does Vincent call James?", "opts": ["To make an appointment", "To say hello", "Suggest a drink"], "a": 2, "note": ""}], "q14": {"topic": "The place to run (chỗ chạy bộ)", "answers": ["In the street", "At the seaside", "On the running track", "In the fitness centre"], "note": ""}, "q15": {"topic": "The arts", "statements": ["Art is only suitable for the privileged few", "The government should invest more in arts", "Children should be exposed to art early", "In the future, art will become more accessible"], "answers": ["W", "M", "B", "M"], "note": ""}, "long": [{"n": 16, "topic": "A musician's life", "subs": [{"q": "What has the musician decided regarding his singing career?", "opts": ["He will retire from singing professionally", "He will make a comeback after a long break", "He will inform fans about new albums"], "a": 0}, {"q": "What could the musician have achieved with his recent albums?", "opts": ["He could have been more successful", "He could have inspired future generations in general", "He could have gotten a bigger fan base"], "a": 0}]}, {"n": 17, "topic": "A new guide(book)", "subs": [{"q": "What does this guidebook offer to its audience?", "opts": ["It creates an adventure", "It focuses mainly on luxury travel", "It includes detailed hotel reviews"], "a": 0}, {"q": "What is the speaker's opinion about this guidebook?", "opts": ["It is only suitable for a particular generation", "It doesn't cover popular tourist attractions", "It is too expensive for most travelers"], "a": 0}]}]}, {"id": "L3", "title": "Đề 3", "p1": [{"n": 1, "q": "What does she usually do in the evening?", "opts": ["listen to music", "Goes for a walk", "go to the coffee shop"], "a": 1, "note": ""}, {"n": 2, "q": "What day do they meet?", "opts": ["on Tuesday", "Thursday", "Friday"], "a": 0, "note": ""}, {"n": 3, "q": "How is being a writer different from other jobs?", "opts": ["She works irregular hours", "She does not have a high salary", "She has no fixed workplace"], "a": 0, "note": ""}, {"n": 4, "q": "Where is she going on her holiday?", "opts": ["The mountains", "The lake", "The park"], "a": 0, "note": ""}, {"n": 5, "q": "Where will the group wait for the bus?", "opts": ["Next to the hotel", "Near the hotel's main entrance", "By the hotel's main entrance"], "a": 2, "note": ""}, {"n": 6, "q": "Where is the tea served?", "opts": ["The building", "On the river boat", "The museum"], "a": 1, "note": ""}, {"n": 7, "q": "What color is the teacher building?", "opts": ["Blue", "Red", "White"], "a": 2, "note": ""}, {"n": 8, "q": "How much are the eggs?", "opts": ["1.25 pound", "2 pounds", "1.50 pounds"], "a": 2, "note": ""}, {"n": 9, "q": "What is the woman going to do on holiday?", "opts": ["Drawing", "Walking", "Cooking"], "a": 1, "note": ""}, {"n": 10, "q": "What do they both buy?", "opts": ["Books", "Trousers", "Clothes"], "a": 2, "note": ""}, {"n": 11, "q": "What did the family do last year?", "opts": ["Camping", "Cycling", "Bowling"], "a": 0, "note": ""}, {"n": 12, "q": "What do they decide to write about?", "opts": ["Scientist", "Artist", "Historian"], "a": 2, "note": ""}, {"n": 13, "q": "What does Marry want to ask her friend about?", "opts": ["How to buy a sofa", "Where to buy cups", "Where to buy a new table"], "a": 2, "note": ""}], "q14": {"topic": "Doing exercise (tập thể dục)", "answers": ["Find exercise tiring", "Have fun exercising with others", "Hate exercise", "Exercise to improve work performance"], "note": ""}, "q15": {"topic": "Singer and music", "statements": ["Singers play a good role for young people", "Taste in music is a highly personal thing", "Music is a universal language", "Music can manipulate people's feelings"], "answers": ["M", "B", "W", "B"], "note": ""}, "long": [{"n": 16, "topic": "Research into happiness (radio MC)", "subs": [{"q": "What does the radio MC say about how the research on happiness has been covered by the media?", "opts": ["It has been accurately reported by the media", "It has not been accurately reported by the media", "It has been ignored completely by the media"], "a": 1}, {"q": "According to the radio MC, what is unlikely regarding the research on happiness?", "opts": ["To find personal happiness", "To find a conclusive answer", "To discuss happiness in the media"], "a": 1}]}, {"n": 17, "topic": "Criticism of the new novel", "subs": [{"q": "What attracts readers to this novel?", "opts": ["The chapters are very short and easy to read", "The characters were interesting", "The book includes detailed historical facts"], "a": 1}, {"q": "What is the speaker's opinion about this novel?", "opts": ["It's unlikely to appeal to international readers", "It will establish the author's popularity", "It needs major editing before publication"], "a": 1}]}]}, {"id": "L4", "title": "Đề 4", "p1": [{"n": 1, "q": "What floor is the office on?", "opts": ["on the first floor", "on the second floor", "on the third floor"], "a": 0, "note": ""}, {"n": 2, "q": "How much did he pay for the computer?", "opts": ["350 pounds", "150 pounds", "250 pounds"], "a": 2, "note": ""}, {"n": 3, "q": "Where does he want to go tomorrow?", "opts": ["The town hall", "The city center", "The museum"], "a": 0, "note": ""}, {"n": 4, "q": "What movie does she recommend?", "opts": ["Comedy film", "action film", "horror film"], "a": 1, "note": ""}, {"n": 5, "q": "A man is calling his friend. Where is he?", "opts": ["the park", "the station", "the town hall"], "a": 2, "note": ""}, {"n": 6, "q": "Where will they meet?", "opts": ["at the university", "at the station", "at the park"], "a": 2, "note": ""}, {"n": 7, "q": "What color shirt did he buy?", "opts": ["Blue", "Black", "Red"], "a": 1, "note": ""}, {"n": 8, "q": "What career did he choose?", "opts": ["to work in business", "to be a teacher", "to keep studying"], "a": 0, "note": ""}, {"n": 9, "q": "When is the assignment due?", "opts": ["on Friday", "on Saturday", "on Thursday"], "a": 1, "note": ""}, {"n": 10, "q": "What does he buy directly at the shop?", "opts": ["Books", "Clothes", "Trousers"], "a": 1, "note": ""}, {"n": 11, "q": "What area is he describing?", "opts": ["a university area", "a park", "a library"], "a": 0, "note": ""}, {"n": 12, "q": "A man wants to buy a new house. What is his biggest problem?", "opts": ["choosing the proper area", "financial problems", "persuading his family"], "a": 2, "note": ""}, {"n": 13, "q": "How old is this city?", "opts": ["150 years", "1500 years", "2000 years"], "a": 1, "note": ""}], "q14": {"topic": "Online shopping", "answers": ["The products are delivered", "It is cheaper", "It saves time", "There are more choices"], "note": ""}, "q15": {"topic": "Actors", "statements": ["Auditions are the most important part of casting", "Actors respond best to a strong script", "Theatre acting and movie acting require different skills", "Actors need to be praised"], "answers": ["M", "W", "B", "B"], "note": ""}, "long": [{"n": 16, "topic": "Advertising and sponsoring", "subs": [{"q": "What does the expert say about advertising?", "opts": ["It helps to reach new customers", "Advertisements might sometimes be repetitive which is annoying", "Advertising costs the same amount of money to produce a movie"], "a": 0}, {"q": "In what way can advertising affect sports?", "opts": ["They help to attract more fans", "They can boost ticket sales and sales of sports related items", "They can generate negative publicity for the sport"], "a": 2}]}, {"n": 17, "topic": "Two big writers in history (Shakespeare...)", "subs": [{"q": "What do these two famous writers have in common?", "opts": ["They both make references to each other in their work", "They both wrote in the same genre", "They both were born in the same country"], "a": 0}, {"q": "What is special about their works?", "opts": ["Their works are all based on real events", "The meaning of their work is not always easily identified", "They use simple language and structure"], "a": 1}]}]}, {"id": "L5", "title": "Đề 5", "p1": [{"n": 1, "q": "What does he want to be?", "opts": ["Reporter", "Chef", "Writer"], "a": 2, "note": ""}, {"n": 2, "q": "What does he drink?", "opts": ["Tea", "Juice", "Water"], "a": 2, "note": ""}, {"n": 3, "q": "What will she do?", "opts": ["Go to the coffee shop", "Go for a drive", "Go on a picnic"], "a": 1, "note": ""}, {"n": 4, "q": "Who did she take the picture of?", "opts": ["The girl's team", "The boy’s team", "Anna, Sara and the girl's team"], "a": 0, "note": ""}, {"n": 5, "q": "The woman is calling a friend about meeting for dinner. How long does it take to get to the station?", "opts": ["20 minutes", "30 minutes", "50 minutes"], "a": 0, "note": ""}, {"n": 6, "q": "What does this family do most weekends?", "opts": ["goes with their friends", "goes bowling", "goes for a walk"], "a": 2, "note": ""}, {"n": 7, "q": "A girl is calling her mother. Which dress does she want?", "opts": ["long and green", "long and red", "short and red"], "a": 1, "note": ""}, {"n": 8, "q": "Which room is her favourite?", "opts": ["Bathroom", "Kitchen", "Bedroom"], "a": 0, "note": ""}, {"n": 9, "q": "What did she do last weekend?", "opts": ["Stayed at home", "Went shopping", "Went to the cinema"], "a": 0, "note": ""}, {"n": 10, "q": "Which room is the largest in her house?", "opts": ["Living room", "Bedroom", "Kitchen"], "a": 2, "note": ""}, {"n": 11, "q": "What is the weather like today?", "opts": ["Cold and not wet", "Hot and wet", "Cold and wet"], "a": 2, "note": ""}, {"n": 12, "q": "What number do you press to buy a new computer?", "opts": ["Two", "Three", "Four"], "a": 1, "note": ""}, {"n": 13, "q": "How does she go to school?", "opts": ["She walks", "She drives", "She goes by bus"], "a": 0, "note": ""}], "q14": {"topic": "Outdoor activities", "answers": ["Horse riding", "Going for a run", "Climbing", "Mountain biking"], "note": ""}, "q15": {"topic": "The Internet", "statements": ["There is too much information on the internet", "Using the internet requires skills", "The internet is changing the way we think", "The internet has made people less patient"], "answers": ["W", "B", "M", "B"], "note": ""}, "long": [{"n": 16, "topic": "Security cameras", "subs": [{"q": "How should people feel about cameras in the workplace?", "opts": ["People should feel uneasy", "Employees probably worry unnecessarily", "Cameras should be banned"], "a": 1}, {"q": "How should people feel about cameras in general?", "opts": ["People should feel paranoid", "People should feel reassured", "Cameras invade personal space"], "a": 1}]}, {"n": 17, "topic": "A writer's new novel (TV announcer)", "subs": [{"q": "What is special about his new novel?", "opts": ["It is quite different compared to his previous works", "It is shorter and easier to read", "It has been written in a different genre"], "a": 0}, {"q": "What is the speaker's opinion of this writer?", "opts": ["He should listen to the critics before writing his next novel", "He is a brilliant but slow writer", "He needs to change his writing style"], "a": 0}]}]}, {"id": "L6", "title": "Đề 6", "p1": [{"n": 1, "q": "What does she usually do in her free time?", "opts": ["Go to the theatre and play sports", "Play sports and go shopping", "Stay at home and shop online"], "a": 0, "note": ""}, {"n": 2, "q": "Where do they go when they travel to India?", "opts": ["Go to the park", "Go to famous places", "Go out to eat"], "a": 0, "note": ""}, {"n": 3, "q": "What outdoor activities do they do in the afternoon?", "opts": ["Play golf", "Go to dance classes", "Play bridge"], "a": 0, "note": ""}, {"n": 4, "q": "Where does she go shopping?", "opts": ["at a new shopping mall", "at a local market", "at a convenient store"], "a": 0, "note": ""}, {"n": 5, "q": "What is her favorite thing to do in her spare time?", "opts": ["going shopping", "playing sports", "going to the theatre"], "a": 2, "note": ""}, {"n": 6, "q": "Which sports is she good at?", "opts": ["Running", "Swimming", "Football"], "a": 2, "note": ""}, {"n": 7, "q": "Where did they meet?", "opts": ["The parking lot", "The front entrance", "The school gate"], "a": 1, "note": ""}, {"n": 8, "q": "The daughter is calling her father. What did she buy?", "opts": ["Trousers", "A dress", "Glasses"], "a": 1, "note": ""}, {"n": 9, "q": "There will be a school party soon, what should the teacher prepare?", "opts": ["Prepare drinks", "Arrange the seat", "Order the food"], "a": 2, "note": ""}, {"n": 10, "q": "When will she need a computer?", "opts": ["Friday", "Thursday", "Monday"], "a": 0, "note": ""}, {"n": 11, "q": "What does he do after work?", "opts": ["Go to the coffee shop", "Play football", "Go home"], "a": 1, "note": ""}, {"n": 12, "q": "What subject does her son like to study?", "opts": ["Science", "Art", "Math"], "a": 1, "note": ""}, {"n": 13, "q": "How many weeks did they spend in India?", "opts": ["One week", "Three weeks", "Two weeks"], "a": 2, "note": ""}], "q14": {"topic": "Protecting the environment (bản 1)", "answers": ["Does not use commercial cleaning products", "Give away used items", "Buy environmentally friendly products", "Reuse containers for storing food"], "note": ""}, "q15": {"topic": "Changes in the workplace", "statements": ["Continuity is important when planning a career", "Job security cannot be guaranteed", "Job satisfaction is an important motivator", "Technological improvement is good for the economy"], "answers": ["M", "W", "B", "M"], "note": ""}, "long": [{"n": 16, "topic": "A break from studying (gap years)", "subs": [{"q": "Why hasn't he gone to college?", "opts": ["He couldn't afford the tuition fees", "He wasn't ready to start higher education", "He didn't get good enough grades"], "a": 1}, {"q": "Why did he decide to travel for 2 years?", "opts": ["To gain life experience", "To avoid studying", "To travel"], "a": 0}]}, {"n": 17, "topic": "A book about the life of a scientist", "subs": [{"q": "Why do many readers find the book interesting?", "opts": ["It relies heavily on technical vocabulary", "It uses simple language to describe complex ideas", "It avoids explaining abstract concepts"], "a": 1}, {"q": "Why is the book so popular?", "opts": ["It is similar to the previous book about the scientist", "It is too difficult to understand", "It is too long"], "a": 0}]}]}, {"id": "L7", "title": "Đề 7", "p1": [{"n": 1, "q": "What time does the train leave? (for him to go on a business trip)", "opts": ["9.45", "8.45", "9.15"], "a": 2, "note": ""}, {"n": 2, "q": "What does her sister look like?", "opts": ["Short", "Tall", "Thin"], "a": 0, "note": ""}, {"n": 3, "q": "What does her sister drink?", "opts": ["Water", "Tea", "Coffee"], "a": 1, "note": ""}, {"n": 4, "q": "A man is calling his wife. Where did they meet?", "opts": ["At the park", "Outside a shop", "At the station"], "a": 1, "note": ""}, {"n": 5, "q": "What time do he have dinner these days?", "opts": ["6 o'clock", "7 o'clock", "8 o'clock"], "a": 1, "note": ""}, {"n": 6, "q": "What does his wife like to do?", "opts": ["sightseeing", "going shopping", "photography"], "a": 2, "note": ""}, {"n": 7, "q": "Why did she become a scientist?", "opts": ["a large stone", "her dream", "her favorite collection"], "a": 0, "note": ""}, {"n": 8, "q": "When can they play football at school?", "opts": ["Friday afternoon", "Wednesday afternoon", "Thursday afternoon"], "a": 1, "note": ""}, {"n": 9, "q": "What is special about the new song?", "opts": ["The singer", "The words", "The melody"], "a": 1, "note": ""}, {"n": 10, "q": "What causes air pollution?", "opts": ["Fire from the countryside", "Pollutants from private cars", "Smoke from factories"], "a": 0, "note": ""}, {"n": 11, "q": "How much does the smallest car cost?", "opts": ["1250 pounds", "2250 pounds", "3250 pounds"], "a": 2, "note": ""}, {"n": 12, "q": "Which room will they study in?", "opts": ["Room 201", "Room 301", "Room 302"], "a": 1, "note": ""}, {"n": 13, "q": "How old is Stephanie?", "opts": ["21", "22", "23"], "a": 0, "note": ""}], "q14": {"topic": "Protecting the environment (bản 2)", "answers": ["Shopping online", "Not driving to work", "Using less electricity", "Using less water"], "note": ""}, "q15": {"topic": "The subject of beauty", "statements": ["People share very similar ideas about beauty", "Views of beauty change over time", "Beauty can be found in unlikely places", "Traditional ideas of beauty are going to change"], "answers": ["M", "W", "B", "W"], "note": ""}, "long": [{"n": 16, "topic": "Sport competition in school", "subs": [{"q": "What is the expert's opinion about sport competitions?", "opts": ["Provide schools with external investments", "Nurture potential sportsmen for the country", "They can cause harmful effects"], "a": 2}, {"q": "What is the expert's advice for schools?", "opts": ["Should consider sports as a mandatory subject", "Provide them with a balance in their lives", "Keep students focused on academic subjects"], "a": 1}]}, {"n": 17, "topic": "Television series", "subs": [{"q": "Why is this series so popular?", "opts": ["It features unknown actors", "It was only available for a short time", "It has consistent quality throughout"], "a": 2}, {"q": "What is the current series industry affected by?", "opts": ["Actors now write most of the scripts themselves", "Viewer habits influence the way that series are made", "Series are no longer produced for online platforms"], "a": 1}]}]}, {"id": "L8", "title": "Đề 8", "p1": [{"n": 1, "q": "How does he feel?", "opts": ["Sick", "Sad", "Well"], "a": 0, "note": ""}, {"n": 2, "q": "The train was delayed. What time does the train leave?", "opts": ["8.45", "9.15", "9.30"], "a": 2, "note": "Có chữ 'delayed' → 9.30 (khác đề 7/12 là 9.15)."}, {"n": 3, "q": "What do they plan to do together?", "opts": ["Go to the coffee shop", "Make plans later", "Have dinner together"], "a": 1, "note": ""}, {"n": 4, "q": "Where does she buy food?", "opts": ["at a local market", "at a convenient store", "at a new shopping centre"], "a": 2, "note": ""}, {"n": 5, "q": "What time is the football match?", "opts": ["1pm", "7pm", "4pm"], "a": 0, "note": ""}, {"n": 6, "q": "What does she drink for lunch?", "opts": ["Tea", "Water", "Iced tea"], "a": 0, "note": ""}, {"n": 7, "q": "A women is introducing a concert. The concert will end with?", "opts": ["A surprise performance", "Some special offers", "The city’s favorite group"], "a": 2, "note": ""}, {"n": 8, "q": "What is the phone number of the shop?", "opts": ["20 10 30", "10 20 30", "30 10 20"], "a": 0, "note": ""}, {"n": 9, "q": "A woman is calling her friend. What did she lose?", "opts": ["Phone", "Bag", "Key"], "a": 0, "note": ""}, {"n": 10, "q": "What time will they meet?", "opts": ["Half past eight", "Quarter to seven", "Quarter to eight"], "a": 2, "note": ""}, {"n": 11, "q": "What are the similarities between his mom and aunt?", "opts": ["They were thin", "They have the same eye color", "They have the same hair color"], "a": 0, "note": ""}, {"n": 12, "q": "How many Americans are there?", "opts": ["one", "two", "three"], "a": 0, "note": ""}, {"n": 13, "q": "How many weeks have they been in India?", "opts": ["1 week", "2 weeks", "3 weeks"], "a": 1, "note": ""}], "q14": {"topic": "Travelling to work", "answers": ["Travel by bus", "Travel by car", "Walk alone", "Walk with a friend"], "note": ""}, "q15": {"topic": "Urban farming", "statements": ["Living space is more important than farming space", "Urban farming sites can be visually appealing", "Urban farming can benefit local economies", "Urban farming cannot meet food needs"], "answers": ["W", "B", "M", "B"], "note": ""}, "long": [{"n": 16, "topic": "A critic talks about a new series", "subs": [{"q": "What is one criticism mentioned regarding the series' storytelling?", "opts": ["The plot is overly complicated", "The dialogues seem unrealistic", "The characters' backgrounds are not explored"], "a": 1}, {"q": "What issue is highlighted about the series' writing?", "opts": ["The humor is poorly executed", "The new industry demand is negatively influencing script production"], "a": 1}]}, {"n": 17, "topic": "Restaurant reviews", "subs": [{"q": "How is this restaurant reviewed by customers?", "opts": ["The food was too exotic for locals", "The location is difficult to find", "The standard of service wasn't good"], "a": 2}, {"q": "What should this restaurant do?", "opts": ["They need to make the customers feel valued and welcome", "They need to focus only on online orders", "They should increase their prices for profit"], "a": 0}]}]}, {"id": "L9", "title": "Đề 9", "p1": [{"n": 1, "q": "What is the mother asking her daughter to buy?", "opts": ["eggs", "chocolates", "bread"], "a": 0, "note": ""}, {"n": 2, "q": "When do they meet?", "opts": ["8.00", "9.00", "10.00"], "a": 2, "note": ""}, {"n": 3, "q": "Why can't she pick up her child?", "opts": ["meet her client", "have an urgent meeting", "stay late at the office"], "a": 2, "note": ""}, {"n": 4, "q": "What did they bring for the picnic?", "opts": ["clothes", "fruit", "food"], "a": 2, "note": ""}, {"n": 5, "q": "What is the population of this village?", "opts": ["10.000", "2.000", "5.000"], "a": 0, "note": ""}, {"n": 6, "q": "What means of transport does he use to get to work?", "opts": ["by bus", "by train", "by car"], "a": 0, "note": ""}, {"n": 7, "q": "What time do experts recommend eating fruit?", "opts": ["in the morning", "in the afternoon", "in the evening"], "a": 0, "note": ""}, {"n": 8, "q": "Why does she wake up early?", "opts": ["to exercise", "to have some quiet time", "to do housework"], "a": 1, "note": ""}, {"n": 9, "q": "Why is he learning to drive?", "opts": ["driving a car is his dream", "he hates public transport", "he has to drive to work"], "a": 2, "note": ""}, {"n": 10, "q": "What course did he take?", "opts": ["Management", "Computer", "Leadership"], "a": 1, "note": ""}, {"n": 11, "q": "What did she like the most about the movie?", "opts": ["the car scenes", "the fight scenes", "the mountain scenes"], "a": 2, "note": ""}, {"n": 12, "q": "What did they both like about the movie?", "opts": ["the characters", "the ending", "the plot"], "a": 1, "note": ""}, {"n": 13, "q": "What did he call to say?", "opts": ["to say hello", "to meet Felix", "to say thank you"], "a": 2, "note": ""}], "q14": {"topic": "Listening to music", "answers": ["To relax", "After waking up", "While singing", "While studying"], "note": ""}, "q15": {"topic": "Information and technology", "statements": ["The future generation will fail to cope with new information", "The information revolution will be good for the economy", "No computer is superior to the human brain", "More should be done to protect individual privacy"], "answers": ["M", "W", "W", "B"], "note": ""}, "long": [{"n": 16, "topic": "Regional Development Plan (city planner)", "subs": [{"q": "What is one of the main criticisms of the Regional Development Plan?", "opts": ["It doesn't provide enough alternatives to driving", "It places too much emphasis on public transportation", "It is too expensive to implement the plan"], "a": 0}, {"q": "What challenge is the Regional Development Plan likely to face?", "opts": ["It may be delayed due to funding issues", "It could face difficulties in gaining government approval", "It is likely to meet resistance from local communities"], "a": 2}]}, {"n": 17, "topic": "Life after university", "subs": [{"q": "How does life change for graduates after university?", "opts": ["They feel more stressed about job seeking", "They are likely to stick to their academic routines", "They are likely to be more flexible and open-minded"], "a": 2}, {"q": "What is a common characteristic of the job market after university?", "opts": ["More opportunities for networking", "More competitive", "Many jobs offer great benefits"], "a": 1}]}]}, {"id": "L10", "title": "Đề 10", "p1": [{"n": 1, "q": "How many copies did he sell?", "opts": ["Over 300000 copies", "100.000 copies", "30.000 copies"], "a": 0, "note": ""}, {"n": 2, "q": "Where did they meet for the bus home?", "opts": ["hotel entrance", "bus station", "market place"], "a": 2, "note": ""}, {"n": 3, "q": "What did he forget?", "opts": ["Money", "Phone", "Glasses"], "a": 2, "note": ""}, {"n": 4, "q": "What does she have in common with her mother?", "opts": ["They look like each other", "They have similar interests", "They have similar characteristics"], "a": 1, "note": "Đề 12 hỏi gần giống nhưng đáp án là 'similar characters'."}, {"n": 5, "q": "What does he buy at the shop?", "opts": ["a suit for the office", "a dress for his wife", "new clothes"], "a": 0, "note": ""}, {"n": 6, "q": "What do birds do in winter?", "opts": ["They look for food reserves", "They stay in groups for protection", "They migrate to other regions"], "a": 1, "note": ""}, {"n": 7, "q": "How much are the eggs?", "opts": ["1.25 pound", "1.50 pound", "2 pounds"], "a": 1, "note": ""}, {"n": 8, "q": "A woman is calling her husband. What time is lunch ready?", "opts": ["1pm", "2pm", "3pm"], "a": 1, "note": ""}, {"n": 9, "q": "What time is the meeting?", "opts": ["2pm", "10am", "11am"], "a": 0, "note": ""}, {"n": 10, "q": "Where is the club near?", "opts": ["A park", "A library", "A coffee shop"], "a": 0, "note": ""}, {"n": 11, "q": "What to feed the cat?", "opts": ["Milk", "Fish", "Cat food"], "a": 1, "note": ""}, {"n": 12, "q": "What does he need to buy for his sister?", "opts": ["Chocolates", "Eggs", "Milk"], "a": 0, "note": ""}, {"n": 13, "q": "Why does she like the manager?", "opts": ["He was good at his job", "He paid her a lot", "He taught her a lot"], "a": 2, "note": ""}], "q14": {"topic": "Art", "answers": ["As a social activity", "With children", "As part of their job", "Alone"], "note": "PDF chỉ tô vàng A-C; D (alone) suy ra từ lời thoại: 'I prefer not to draw with friends'."}, "q15": {"topic": "Politics", "statements": ["Young people are becoming more interested in politics", "Social media has changed political activism", "People are better informed about political issues", "More women are likely to participate in politics"], "answers": ["B", "M", "W", "B"], "note": ""}, "long": [{"n": 16, "topic": "Making plans (goals)", "subs": [{"q": "What does the speaker say about short-term goals?", "opts": null, "ans": "It allows you to be more flexible"}, {"q": "What is the speaker's opinion about goal setting?", "opts": null, "ans": "It can prevent you from making mistakes"}]}, {"n": 17, "topic": "Promotion campaign for a product", "subs": [{"q": "What is the main issue with the product's promotion campaign?", "opts": ["They use exaggerated claims", "It is not targeting the correct market", "It is using outdated advertising methods"], "a": 1}, {"q": "Why is the product struggling to stand out in the market?", "opts": ["It is priced too high compared to its competitors", "It is too similar to many existing products", "It is not available in enough stores"], "a": 1}]}]}, {"id": "L11", "title": "Đề 11", "p1": [{"n": 1, "q": "What new thing is being built at the school?", "opts": ["A stadium", "A Performance space", "A school yard"], "a": 1, "note": ""}, {"n": 2, "q": "What does he advice young people to do to save money?", "opts": ["Cook for yourself", "Save money", "Buy things online"], "a": 0, "note": ""}, {"n": 3, "q": "What does he like about Dubai?", "opts": ["He gets a higher salary", "He enjoys the weather here", "He enjoys his job here"], "a": 2, "note": ""}, {"n": 4, "q": "When did they decide to meet?", "opts": ["7am on Friday", "9am on Sunday", "9am on Saturday"], "a": 2, "note": ""}, {"n": 5, "q": "How long does it take to get to the station?", "opts": ["15 minutes", "20 minutes", "25 minutes"], "a": 1, "note": ""}, {"n": 6, "q": "Why was the museum visit cancelled?", "opts": ["Join other activities", "Poor weather conditions", "Not enough people"], "a": 2, "note": ""}, {"n": 7, "q": "What means of transport does he use to get to work?", "opts": ["by bus", "by train", "by car"], "a": 0, "note": ""}, {"n": 8, "q": "What does this family do most weekends?", "opts": ["goes with their friends", "goes bowling", "goes for a walk"], "a": 2, "note": ""}, {"n": 9, "q": "What does he remember most about his school days?", "opts": ["Homework", "History classes", "Teachers"], "a": 1, "note": ""}, {"n": 10, "q": "Where is the cafe?", "opts": ["Next to the station", "Near the gift shop", "Opposite the gift shop"], "a": 2, "note": ""}, {"n": 11, "q": "Who is coming to visit him this weekend?", "opts": ["His mother", "His sister", "His sister and her children"], "a": 2, "note": ""}, {"n": 12, "q": "Who does she live with?", "opts": ["Her colleague", "Her sister", "Best friends"], "a": 2, "note": ""}, {"n": 13, "q": "What did she advice for people who lack motivation at work?", "opts": ["quit the job", "ask for a salary increase", "request to transfer"], "a": 2, "note": ""}], "q14": {"topic": "Using the internet", "answers": ["Watch films", "Communicate with friends", "Complete assignments", "Find transport information"], "note": ""}, "q15": {"topic": "University and technology", "statements": ["Technology helps make education more accessible", "Social interaction is important", "The diverse curriculum is not an advantage", "University competition should be encouraged"], "answers": ["B", "W", "M", "W"], "note": ""}, "long": [{"n": 16, "topic": "Writer's block (a writer's experience)", "subs": [{"q": "What does the writer believe helps her the most in her writing process?", "opts": ["Writing every day for 15-20 minutes", "Creating dedicated periods for writing", "Finding a quiet space to work"], "a": 1}, {"q": "What does the writer regret doing during her experience with writer's block?", "opts": ["Refusing to seek the advice of others", "Ignoring feedback from editors", "Writing without a plan"], "a": 0}]}, {"n": 17, "topic": "Professionalism", "subs": [{"q": "What does the expert say being professional is all about?", "opts": ["To maintain a positive attitude", "To create a good working environment", "To make good impressions"], "a": 0}, {"q": "What does the expert say about the definition of professionalism?", "opts": ["It is the same as 40 years ago", "Our definition of it is changing", "It will not change anymore"], "a": 1}]}]}, {"id": "L12", "title": "Đề 12", "p1": [{"n": 1, "q": "Why did he decide to buy this jacket?", "opts": ["It was fashionable", "It will keep him warm", "It was cheap"], "a": 1, "note": ""}, {"n": 2, "q": "Why was the flight cancelled?", "opts": ["There are no flight staff", "Plane maintenance", "Poor weather conditions"], "a": 2, "note": ""}, {"n": 3, "q": "Which door do they need to take to get to Edinburgh?", "opts": ["Two", "Three", "Four"], "a": 0, "note": ""}, {"n": 4, "q": "What will the father do for his son?", "opts": ["Arrange private classes", "Do homework with his son", "Arrange sports classes"], "a": 0, "note": ""}, {"n": 5, "q": "What encouraged her to become a scientist?", "opts": ["a large stone", "her dream", "her favorite collection"], "a": 0, "note": ""}, {"n": 6, "q": "How many minutes will he have to speak for?", "opts": ["10", "15", "25"], "a": 1, "note": ""}, {"n": 7, "q": "What did the man enjoy doing last year?", "opts": ["Running", "Cycling", "Walking"], "a": 1, "note": ""}, {"n": 8, "q": "Where is the office?", "opts": ["Opposite the hotel", "Near the park", "Opposite the station"], "a": 0, "note": ""}, {"n": 9, "q": "Why does the man prefer travelling by train?", "opts": ["Convenient", "Friendly", "Practical"], "a": 2, "note": ""}, {"n": 10, "q": "What is special about the new song?", "opts": ["The singer", "The words", "The melody"], "a": 1, "note": ""}, {"n": 11, "q": "What time does the train leave? (for him to go on a business trip)", "opts": ["9.45", "8.45", "9.15"], "a": 2, "note": ""}, {"n": 12, "q": "What do the daughter and her mother have in common?", "opts": ["They look like each other", "They have similar characters", "They have similar characteristics"], "a": 1, "note": "Đề 10 hỏi gần giống nhưng đáp án là 'similar interests'."}, {"n": 13, "q": "Why does she want to be a writer?", "opts": ["Help people", "Make money", "Her dream"], "a": 0, "note": ""}], "q14": {"topic": "Studying (2) – nơi học", "answers": ["In the coffee shop", "In the park", "On public transport", "At home"], "note": "⚠️ Trong PDF phần tô vàng ghi A-At home, B-Coffee shop, C-Park, D-Public transport, nhưng lời thoại trong chính PDF lại là A-coffee shop, B-park, C-train, D-home. Web dùng theo LỜI THOẠI. Nên hỏi lại giáo viên."}, "q15": {"topic": "Community", "statements": ["Community design influences people's behaviour", "A sense of community takes time", "Work community and social community are the same", "Technology improves the way communities are formed"], "answers": ["B", "W", "M", "B"], "note": "Đề ghi: Đáp án đúng là B-W-M-B"}, "long": [{"n": 16, "topic": "The importance of sleep", "subs": [{"q": "The most important thing to help you sleep well is:", "opts": ["Blocking noise and light is the key", "Beds are best for sleeping", "Resting sufficiently is necessary"], "a": 0}, {"q": "According to the expert, what is the public attitude towards sleeping?", "opts": ["The media overemphasize the subject", "The young generation tend to have unhealthy sleeping habits", "Sleeping quality has deteriorated over time"], "a": 0}]}, {"n": 17, "topic": "Writer's block (= đề 11 câu 16)", "subs": [{"q": "What does the writer believe helps her the most in her writing process?", "opts": ["Writing every day for 15-20 minutes", "Creating dedicated periods for writing", "Finding a quiet space to work"], "a": 1}, {"q": "What does the writer regret doing during her experience with writer's block?", "opts": ["Refusing to seek the advice of others", "Ignoring feedback from editors", "Writing without a plan"], "a": 0}]}]}, {"id": "M1", "title": "Đề mới 1", "p1": [{"n": 1, "q": "How much does a bus card cost?", "opts": ["$10", "$20", "$30"], "a": 1, "note": ""}, {"n": 2, "q": "How much money is left in the kitchen?", "opts": ["20 pounds", "10 pounds", "30 pounds"], "a": 1, "note": ""}, {"n": 3, "q": "What bus number stops near the boy's home?", "opts": ["eight", "ten", "nine"], "a": 0, "note": ""}, {"n": 4, "q": "What time is dinner?", "opts": ["8:30 pm", "7:30 pm", "9:30 pm"], "a": 1, "note": ""}, {"n": 5, "q": "What time do they arrange the meeting?", "opts": ["3:30 pm", "4:30 pm", "5:30 pm"], "a": 2, "note": ""}, {"n": 6, "q": "What time does the party start?", "opts": ["5 o'clock", "4 o'clock", "3 o'clock"], "a": 2, "note": ""}, {"n": 7, "q": "A man has a new job. How many days does the man have to work?", "opts": ["3 days", "4 days", "5 days"], "a": 0, "note": ""}, {"n": 8, "q": "Why can't he do the job today?", "opts": ["He sicks", "He has another appointment", "He has to eat"], "a": 1, "note": ""}, {"n": 9, "q": "What is the man going to do?", "opts": ["Get something to eat", "Go to sleep", "Get something to drink"], "a": 0, "note": ""}, {"n": 10, "q": "What is the new health center next to?", "opts": ["A bus station", "A train station", "An airport"], "a": 1, "note": ""}, {"n": 11, "q": "In which room will the director's presentation happen?", "opts": ["The bedroom", "The meeting room", "The living room"], "a": 1, "note": ""}, {"n": 12, "q": "On which floor is the French class?", "opts": ["Third", "First", "Second"], "a": 2, "note": ""}, {"n": 13, "q": "Where is she taking the staff to?", "opts": ["To a different country", "To a different city", "To a village"], "a": 0, "note": ""}], "q14": {"topic": "Protecting the environment (bản 1)", "answers": ["Does not use commercial cleaning products", "Give away used items", "Buy environmentally friendly products", "Reuse containers for storing food"], "note": ""}, "q15": {"topic": "Volunteers (litter programme)", "statements": ["Media exaggerates the benefits of the programme", "Littering will always be a problem", "The volunteers' motivations do not affect the programme outcome", "Punishment is the most effective way to prevent littering"], "answers": ["B", "M", "W", "M"], "note": "Đàn ông nói trước: B-M-W-M · Nữ nói trước thì đổi Man↔Woman: B-W-M-W"}, "long": [{"n": 16, "topic": "Podcasts", "subs": [{"q": "", "opts": null, "ans": "Creators do not promote their shows"}, {"q": "", "opts": null, "ans": "It is a great way to build a community"}]}, {"n": 17, "topic": "Productivity (apps/tools)", "subs": [{"q": "", "opts": null, "ans": "Effective time management"}, {"q": "", "opts": null, "ans": "Using them effectively requires effort"}]}]}, {"id": "M2", "title": "Đề mới 2", "p1": [{"n": 1, "q": "The woman is calling a friend about meeting for dinner. How long does it take to get to the station?", "opts": ["40 minutes", "20 minutes", "60 minutes"], "a": 0, "note": "Khác với đề 5 & 11 (20 minutes): ở đề này phương án là 40/20/60 và đáp án là 40."}, {"n": 2, "q": "Listen to a friend talking about selling her music player. How much did she sell it for?", "opts": ["30 dollars", "50 dollars", "70 dollars"], "a": 1, "note": ""}, {"n": 3, "q": "Lalia is talking to her friend about her upcoming trip. How much does she think the bus fare will be?", "opts": ["£2.5", "£1.5", "£5.0"], "a": 0, "note": ""}, {"n": 4, "q": "A woman is chatting with a friend about her afternoon plans. What is she going to do this afternoon?", "opts": ["Sleep at home", "Go to the cinema", "Go on a city tour"], "a": 2, "note": ""}, {"n": 5, "q": "Jane is calling her friend Martha. What time are they going to meet?", "opts": ["4.30", "5.30", "6.30"], "a": 1, "note": ""}, {"n": 6, "q": "A man is calling his friend. Where will they meet?", "opts": ["At the library", "At the mall", "By the park"], "a": 2, "note": ""}, {"n": 7, "q": "Dan is going to university. Where should Dan turn right?", "opts": ["At the school", "At the bakery", "At the traffic lights"], "a": 2, "note": ""}, {"n": 8, "q": "A saleswoman is talking to her customer. How much is the cheapest computer in the shop?", "opts": ["120 pounds", "135 pounds", "160 pounds"], "a": 1, "note": ""}, {"n": 9, "q": "A man is talking to his friend. Why does he choose to be a doctor?", "opts": ["To be famous", "To travel the world", "To help people"], "a": 2, "note": ""}, {"n": 10, "q": "Tom is talking with his friend about his teachers. What is his favourite teacher?", "opts": ["Mr. White", "Miss Brown", "Mrs. Green"], "a": 1, "note": ""}, {"n": 11, "q": "A woman is talking to a shop assistant. Why does the woman return the dress?", "opts": ["It is torn", "Wrong style", "Because of its size"], "a": 2, "note": ""}, {"n": 12, "q": "Louis is having dinner in a new restaurant. What is his opinion about that restaurant?", "opts": ["The food is cold", "It is too noisy", "The service is slow"], "a": 2, "note": ""}, {"n": 13, "q": "A teacher is talking to her students. Where are the students now?", "opts": ["At the zoo", "In a townhouse", "In a library"], "a": 1, "note": ""}], "q14": {"topic": "Using the internet", "answers": ["Watch films", "Communicate with friends", "Complete assignments", "Find transport information"], "note": ""}, "q15": {"topic": "Children & technology", "statements": ["Children are interested in tech-based learning", "Children find it difficult to communicate offline", "Families require help with management of technology", "Children can learn to regulate their online interactions"], "answers": ["B", "B", "M", "W"], "note": ""}, "long": [{"n": 16, "topic": "Career (a musician)", "subs": [{"q": "", "opts": null, "ans": "Belief in her musical instincts"}, {"q": "", "opts": null, "ans": "Performers find it hard to get started"}]}, {"n": 17, "topic": "The book (a biography)", "subs": [{"q": "", "opts": null, "ans": "It has a good description of a specific period of time"}, {"q": "", "opts": null, "ans": "It is an unconventional biography"}]}]}, {"id": "M3", "title": "Đề mới 3", "p1": [{"n": 1, "q": "Listen to the speaker talking on the radio. What is she talking about?", "opts": ["Her favorite hobby", "Her journey to work", "Her weekend plans"], "a": 1, "note": ""}, {"n": 2, "q": "What is the woman going to do?", "opts": ["Have lunch", "Go home", "Have coffee"], "a": 2, "note": ""}, {"n": 3, "q": "Listen to an auction man talking about a cabinet. Which part of the cabinet is original?", "opts": ["The handles", "The doors", "The drawer"], "a": 2, "note": ""}, {"n": 4, "q": "A finance expert is giving advice to young people. What shouldn't they do?", "opts": ["Save for emergencies.", "Spend too much on clothes.", "Ask for more money"], "a": 2, "note": ""}, {"n": 5, "q": "Listen to a woman explaining why he was late. What is the main reason he gets late?", "opts": ["Missed the train", "Forgot something", "Overslept"], "a": 0, "note": ""}, {"n": 6, "q": "David is in an interview. What was his last job?", "opts": ["A teacher", "An engineer", "An electrician"], "a": 2, "note": ""}, {"n": 7, "q": "A tour guide is introducing a famous building. What is this building currently used for?", "opts": ["A department store", "A cinema", "A museum"], "a": 0, "note": ""}, {"n": 8, "q": "A woman is going to the cinema with her husband. What time does the movie begin?", "opts": ["7:00", "6:40", "9:20"], "a": 1, "note": ""}, {"n": 9, "q": "A man is calling his mother. How long will he be late?", "opts": ["20 minutes", "15 minutes", "10 minutes"], "a": 2, "note": ""}, {"n": 10, "q": "The man is talking about his key. Where did he find the key?", "opts": ["In the bedroom", "In the front door", "In his car"], "a": 1, "note": ""}, {"n": 11, "q": "A man is talking about his job. Where is he working now?", "opts": ["In a big company", "At a university", "In a bank"], "a": 2, "note": ""}, {"n": 12, "q": "Listen to a woman giving advice on saving money. What advice does she give to save money?", "opts": ["Use the public transport", "Put money into the bank", "Buy in bulk"], "a": 0, "note": ""}, {"n": 13, "q": "Listen to the conversation about the directions. Where is the library located?", "opts": ["Behind the square", "In front of the square", "On the left of the square"], "a": 2, "note": ""}], "q14": {"topic": "A new restaurant", "answers": ["Were hungry after dinner", "Ordered the wrong dish", "Met successful staff", "Watched a nice performance"], "note": ""}, "q15": {"topic": "Home schooling", "statements": ["Homeschooling parents should create their own curriculum", "Homeschooling multiple children at the same time is a good idea", "Homeschooling deprives children of important social interaction", "Homeschooling will become less popular in the future"], "answers": ["M", "B", "W", "M"], "note": "Bản rút gọn trong đề: Đàn ông bắt đầu W-M-M-B · Phụ nữ bắt đầu M-W-W-B (thứ tự câu trong đề thi thật có thể khác → nhớ theo NỘI DUNG câu)"}, "long": [{"n": 16, "topic": "Nutritionist", "subs": [{"q": "", "opts": null, "ans": "When she did a biology degree"}, {"q": "", "opts": null, "ans": "After solving people's problems in a helpline"}]}, {"n": 17, "topic": "Cycling expedition", "subs": [{"q": "", "opts": null, "ans": "Be well informed of the places you are going to visit"}, {"q": "", "opts": null, "ans": "Knowing the people and cultures in the different countries"}]}]}], "groups": [{"title": "Thiếu động lực/không hài lòng với công việc → giải pháp", "kind": "same", "refs": [["L1", 2], ["L11", 13]], "tip": "Luôn là: request a transfer (xin chuyển bộ phận)."}, {"title": "Giá trứng (eggs)", "kind": "same", "refs": [["L3", 8], ["L10", 7]], "tip": "1.50 pounds – số ở giữa."}, {"title": "Gia đình làm gì hầu hết cuối tuần", "kind": "same", "refs": [["L5", 6], ["L11", 8]], "tip": "goes for a walk."}, {"title": "Anh ấy đi làm bằng phương tiện gì", "kind": "same", "refs": [["L9", 6], ["L11", 7]], "tip": "by bus."}, {"title": "Môn yêu thích / nhớ nhất thời đi học", "kind": "same", "refs": [["L2", 7], ["L11", 9]], "tip": "History classes."}, {"title": "Tàu chạy mấy giờ (đi công tác)", "kind": "same", "refs": [["L7", 1], ["L12", 11]], "tip": "9.15. Nếu có chữ 'delayed' (đề 8) thì 9.30."}, {"title": "Bài hát mới có gì đặc biệt", "kind": "same", "refs": [["L7", 9], ["L12", 10]], "tip": "The words (lời bài hát)."}, {"title": "Vì sao cô ấy trở thành nhà khoa học", "kind": "same", "refs": [["L7", 7], ["L12", 5]], "tip": "a large stone (một hòn đá lớn) – đáp án lạ nên dễ nhớ."}, {"title": "Ở Ấn Độ bao nhiêu tuần", "kind": "same", "refs": [["L6", 13], ["L8", 13]], "tip": "2 weeks. (Đề 6 câu 2: ở Ấn Độ thì đi công viên – go to the park.)"}, {"title": "Câu 14 – Bảo vệ môi trường (bản 1)", "kind": "same14", "refs": [["L6", 14], ["M1", 14]], "tip": "Không dùng chất tẩy rửa – Cho đồ cũ – Mua đồ thân thiện môi trường – Tái dùng hộp đựng."}, {"title": "Câu 14 – Dùng internet", "kind": "same14", "refs": [["L11", 14], ["M2", 14]], "tip": "Xem phim – Nói chuyện bạn bè – Làm bài tập – Tìm thông tin xe buýt."}, {"title": "Câu 16/17 – Writer's block", "kind": "samelong", "refs": [["L11", 16], ["L12", 17]], "tip": "Create dedicated periods for writing + Refuse to seek advice of others."}, {"title": "Mất bao lâu đến ga (station)", "kind": "similar", "refs": [["L5", 5], ["L11", 5], ["M2", 1]], "tip": "Có phương án 40 → chọn 40 (đề mới 2). Không có 40 → 20 minutes (đề 5, 11)."}, {"title": "Điểm chung với mẹ", "kind": "similar", "refs": [["L10", 4], ["L12", 12], ["L8", 11]], "tip": "Đề 10: similar interests · Đề 12 (daughter & mother): similar characters · Mẹ & dì (đề 8): they were thin."}, {"title": "Tàu chạy / tàu trễ", "kind": "similar", "refs": [["L7", 1], ["L12", 11], ["L8", 2]], "tip": "Công tác → 9.15 · Bị delayed → 9.30."}, {"title": "Uống gì?", "kind": "similar", "refs": [["L2", 2], ["L5", 2], ["L7", 3], ["L8", 6]], "tip": "Đàn ông: có 'Water and iced tea' → Iced tea; có Tea/Juice/Water → Water. Phụ nữ (chị gái, bữa trưa) → Tea."}, {"title": "Mua sắm ở đâu", "kind": "similar", "refs": [["L6", 4], ["L8", 4]], "tip": "Luôn là chỗ MỚI: new shopping mall / new shopping centre."}, {"title": "Mua gì ở cửa hàng", "kind": "similar", "refs": [["L3", 10], ["L4", 10], ["L10", 5]], "tip": "Có 'Clothes' → chọn Clothes. Đề 10 (không có Clothes chung chung) → a suit for the office."}, {"title": "Thời gian rảnh / buổi tối / thứ Bảy làm gì", "kind": "similar", "refs": [["L1", 13], ["L6", 1], ["L6", 5], ["L3", 1], ["L2", 5]], "tip": "Free time (đề 1) → Drawing · Đề 6 → theatre (+ sports) · Buổi tối → walk · Thứ Bảy → sees her family."}, {"title": "Nghề nghiệp: nhà văn / bác sĩ", "kind": "similar", "refs": [["L5", 1], ["L2", 10], ["L3", 3], ["L12", 13], ["M2", 9]], "tip": "Vì sao chọn nghề → Help people · Muốn làm gì → Writer · Nghề đầu tiên của nhà văn → teacher · Khác biệt nghề viết → irregular hours."}, {"title": "Mấy giờ gặp / họp", "kind": "similar", "refs": [["L1", 8], ["L3", 2], ["L2", 12], ["L9", 2], ["L10", 9], ["M1", 5], ["M2", 5], ["L8", 10], ["L1", 3], ["L11", 4]], "tip": "Tuesday xuất hiện 2 lần (đề 1, 3). 5:30 xuất hiện 2 lần (mới 1, mới 2). Họp lúc 10.15 / 10.00 / 2pm – phân biệt bằng số đề."}, {"title": "Gặp nhau ở đâu", "kind": "similar", "refs": [["L4", 6], ["M2", 6], ["L10", 10], ["L6", 7], ["L10", 2], ["L3", 5], ["L7", 4]], "tip": "'Park' xuất hiện 3 lần (đề 4, mới 2, đề 10). Lối vào: front entrance / by the hotel's main entrance."}, {"title": "Vì sao bị huỷ", "kind": "similar", "refs": [["L11", 6], ["L12", 2]], "tip": "Bảo tàng → not enough people · Chuyến bay → poor weather."}, {"title": "Đồ cổ: phần nào nguyên bản", "kind": "similar", "refs": [["L1", 1], ["M3", 3]], "tip": "Hỏi NOT original → Furniture · Hỏi phần nào original (tủ) → The drawer."}, {"title": "Tiết kiệm tiền", "kind": "similar", "refs": [["L11", 2], ["M3", 12], ["M3", 4]], "tip": "Cook for yourself · Use public transport · Không nên: Ask for more money."}, {"title": "Giờ ăn tối", "kind": "similar", "refs": [["L7", 5], ["M1", 4]], "tip": "Đều là 7: 7 o'clock / 7:30 pm."}, {"title": "Vị trí: opposite...", "kind": "similar", "refs": [["L12", 8], ["L11", 10], ["L4", 1]], "tip": "Office → opposite the hotel · Cafe → opposite the gift shop · Office floor → first floor."}, {"title": "Phim", "kind": "similar", "refs": [["L9", 11], ["L9", 12], ["L4", 4]], "tip": "Cô ấy thích nhất → mountain scenes · Cả hai thích → the ending · Gợi ý phim → action film."}, {"title": "Town hall", "kind": "similar", "refs": [["L4", 3], ["L4", 5]], "tip": "Cả 2 câu đề 4 đều là the town hall."}, {"title": "Bóng đá", "kind": "similar", "refs": [["L6", 6], ["L6", 11], ["L7", 8], ["L8", 5]], "tip": "Giỏi môn → Football · Sau giờ làm → Play football · Khi nào chơi ở trường → Wednesday afternoon · Trận đấu → 1pm."}, {"title": "Mua cho ai / ai đến chơi", "kind": "similar", "refs": [["L10", 12], ["L9", 1], ["L11", 11]], "tip": "Mua cho em gái → chocolates · Mẹ bảo con gái mua → eggs · Ai đến chơi → sister and her children."}, {"title": "Giá tiền", "kind": "similar", "refs": [["L4", 2], ["M2", 8], ["L7", 11], ["M1", 1], ["M2", 2], ["M2", 3]], "tip": "Computer 250 · Cheapest computer 135 · Smallest car 3250 · Bus card $20 · Music player $50 · Bus fare £2.5."}, {"title": "Quên / mất / để quên đồ", "kind": "similar", "refs": [["L10", 3], ["L8", 9], ["L1", 6], ["M3", 10]], "tip": "Quên kính (glasses) · Mất điện thoại (phone) · Để ở góc quán (in the corner) · Chìa khoá ở cửa trước."}, {"title": "Câu 14 – Môi trường: 2 phiên bản khác nhau", "kind": "sim14", "refs": [["L6", 14], ["L7", 14]], "tip": "Bản 1 (đề 6, mới 1): cleaning products / give away / eco products / containers. Bản 2 (đề 7): online / not driving / electricity / water. Nhìn phương án là biết bản nào."}, {"title": "Câu 14 – Học ở đâu: 2 phiên bản", "kind": "sim14", "refs": [["L1", 14], ["L12", 14]], "tip": "Đề 1: various places / quiet / music / late at night. Đề 12: coffee shop / park / public transport / home."}, {"title": "Câu 16/17 – Tiểu thuyết / sách", "kind": "simlong", "refs": [["L3", 17], ["L5", 17], ["L6", 17], ["M2", 17]], "tip": "Novel bị phê bình → characters interesting + establish popularity · Novel mới của nhà văn → different from previous + listen to critics · Sách về nhà khoa học → simple language + similar to previous book · Biography → specific period + unconventional."}, {"title": "Câu 16/17 – Phim bộ (series)", "kind": "simlong", "refs": [["L7", 17], ["L8", 16]], "tip": "TV series nổi tiếng → consistent quality + viewer habits influence · Nhà phê bình → dialogues unrealistic + industry demand hurts scripts. Điểm chung: 'ngành công nghiệp/khán giả ảnh hưởng cách làm phim'."}, {"title": "Câu 15 – Công nghệ (nhiều đề)", "kind": "sim15", "refs": [["L5", 15], ["L9", 15], ["L11", 15], ["M2", 15]], "tip": "Internet (WBMB) · Information tech (MWWB) · University & tech (BWMW) · Children (BBMW)."}], "extra": [{"topic": "An exhibition of the Greek artist Jim Panos (đề mới 3 – chủ đề phụ)", "answers": ["Panos's painting would reflect the influence of his previous work", "It provided a window into the past"]}], "pos": {"A": 62, "C": 71, "B": 62}, "numStats": {"MIN": 11, "MID": 24, "MAX": 7}, "q15": {"W": 18, "B": 22, "M": 20}, "longPos": {"A": 18, "C": 8, "B": 19}};
+const $ = s => document.querySelector(s);
+const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const store = {
+  get(k, d){ try{ const v = localStorage.getItem('lx-'+k); return v==null ? d : JSON.parse(v); }catch(e){ return d; } },
+  set(k, v){ try{ localStorage.setItem('lx-'+k, JSON.stringify(v)); }catch(e){} }
+};
+const MWB = {M:'Man', W:'Woman', B:'Both'};
+const LET = 'ABCD';
+const byId = Object.fromEntries(D.exams.map(e => [e.id, e]));
+const shuffle = a => { a = a.slice(); for(let i=a.length-1;i>0;i--){ const j=Math.floor(Math.random()*(i+1)); [a[i],a[j]]=[a[j],a[i]]; } return a; };
+const TOTAL = 25;
+const exName = id => byId[id].title;
+function refText(id, n){
+  const e = byId[id];
+  if(n<=13){ const q = e.p1[n-1]; return {q:q.q, a:q.opts[q.a]}; }
+  if(n==14) return {q:'Câu 14 – '+e.q14.topic, a:e.q14.answers.map((x,i)=>LET[i]+': '+x).join(' · ')};
+  if(n==15) return {q:'Câu 15 – '+e.q15.topic, a:e.q15.answers.join('-')};
+  const l = e.long[n-16]; return {q:'Câu '+n+' – '+l.topic, a:l.subs.map(longAns).join(' + ')};
+}
+const longAns = s => s.opts ? s.opts[s.a] : s.ans;
+
+/* wrong-answer bank: id -> count */
+let wrong = store.get('wrong', {});
+const markWrong = (id, bad) => { if(bad) wrong[id] = (wrong[id]||0)+1; else delete wrong[id]; store.set('wrong', wrong); };
+let best = store.get('best', {});
+
+function figs(){
+  const done = Object.keys(best).length;
+  const avg = done ? Math.round(Object.values(best).reduce((a,b)=>a+b,0)/done) : 0;
+  $('#figs').innerHTML = [
+    [D.exams.length,'đề · 17 câu mỗi đề'],
+    [D.groups.filter(g=>!g.kind.startsWith('sim')).length,'nhóm câu trùng y hệt'],
+    [D.groups.filter(g=>g.kind.startsWith('sim')).length,'nhóm câu dễ nhầm'],
+    [done+'/'+D.exams.length,'đề đã làm'+(done?' · TB '+avg+'/'+TOTAL:'')],
+    [Object.keys(wrong).length,'câu đang sai cần ôn']
+  ].map(([b,s])=>`<div><b>${esc(b)}</b><span>${esc(s)}</span></div>`).join('');
+}
+
+/* ---------- Exam list ---------- */
+function viewList(){
+  return `<h2>Chọn đề để làm</h2>
+  <div class="bar small">Mỗi đề 25 điểm: câu 1–13 (13), câu 14 (4), câu 15 (4), câu 16–17 (4). Điểm cao nhất được lưu trên trình duyệt này.</div>
+  <div class="grid">${D.exams.map(e=>{
+    const b = best[e.id];
+    return `<a class="ex" href="#de-${e.id}"><b>${esc(e.title)}</b>
+      <div class="small">14: ${esc(e.q14.topic)}<br>15: ${esc(e.q15.topic)}</div>
+      <div class="meter"><i style="width:${b?b/TOTAL*100:0}%"></i></div>
+      <div class="small">${b!=null?'Cao nhất: '+b+'/'+TOTAL:'Chưa làm'}</div></a>`;}).join('')}
+  </div>`;
+}
+
+/* ---------- Exam ---------- */
+let cur = null; // {id, sel:{}, done:false, orders:{}}
+function startExam(id){
+  const e = byId[id];
+  const shuf = store.get('shuf', true);
+  const orders = {};
+  e.p1.forEach(q => orders['p'+q.n] = shuf ? shuffle([0,1,2]) : [0,1,2]);
+  e.long.forEach(l => l.subs.forEach((s,j)=>{ if(s.opts) orders['l'+l.n+'-'+j] = shuf ? shuffle(s.opts.map((_,i)=>i)) : s.opts.map((_,i)=>i); }));
+  orders.q14 = shuffle([0,1,2,3]);
+  cur = {id, sel:{}, done:false, orders, instant: store.get('inst', false)};
+}
+function viewExam(id){
+  if(!cur || cur.id!==id) startExam(id);
+  const e = byId[id], S = cur.sel, done = cur.done;
+  const showQ = key => done || (cur.instant && S[key]!=null);
+  const optBtns = (key, opts, ans, order) => `<div class="opts">${order.map((i,k)=>{
+      let c = S[key]===i ? 'sel' : '';
+      if(showQ(key)){ if(i===ans) c='right'; else if(S[key]===i) c='wrong'; }
+      return `<button class="${c}" data-k="${key}" data-v="${i}">${LET[k]}. ${esc(opts[i])}</button>`;}).join('')}</div>`;
+  let h = `<div class="bar"><a href="#lam-de">← Tất cả đề</a></div>
+   <h2>${esc(e.title)}</h2>
+   <div class="bar">
+    <label><input type="checkbox" id="shuf" ${store.get('shuf',true)?'checked':''}> Trộn thứ tự A/B/C (nhớ nội dung, không nhớ chữ cái)</label>
+    <label><input type="checkbox" id="inst" ${cur.instant?'checked':''}> Hiện đúng/sai ngay khi chọn</label>
+    <button id="reset">Làm lại</button>
+   </div>`;
+  e.p1.forEach(q=>{
+    const key='p'+q.n;
+    h += `<div class="q"><span class="num">${q.n}.</span>${esc(q.q)}${optBtns(key,q.opts,q.a,cur.orders[key])}
+      ${showQ(key)&&q.note?`<div class="note">${esc(q.note)}</div>`:''}</div>`;
+  });
+  // Q14
+  const o14 = cur.orders.q14;
+  h += `<div class="q"><span class="num">14.</span>Bốn người nói về <b>${esc(e.q14.topic)}</b>. Ghép mỗi người với ý đúng.
+    ${['A','B','C','D'].map((p,i)=>{
+      const key='q14-'+i, v=S[key];
+      const st = done ? (v===i?'<span class="ok">✓</span>':`<span class="bad">✗ → ${esc(e.q14.answers[i])}</span>`) : '';
+      return `<div class="row"><b>Person ${p}</b><div><select id="s14-${i}" data-k="${key}"><option value="">— chọn —</option>${o14.map(j=>`<option value="${j}" ${v===j?'selected':''}>${esc(e.q14.answers[j])}</option>`).join('')}</select>${st?'<div class="small">'+st+'</div>':''}</div></div>`;}).join('')}
+    ${done&&e.q14.note?`<div class="note">${esc(e.q14.note)}</div>`:''}</div>`;
+  // Q15
+  h += `<div class="q"><span class="num">15.</span>Man / Woman / Both – chủ đề <b>${esc(e.q15.topic)}</b>
+    ${e.q15.statements.map((s,i)=>{
+      const key='q15-'+i, ans=e.q15.answers[i];
+      return `<div class="st"><div>${i+1}. ${esc(s)}</div><div class="mwb">${['M','W','B'].map(x=>{
+        let c = S[key]===x?'sel':''; if(showQ(key)){ if(x===ans) c='right'; else if(S[key]===x) c='wrong'; }
+        return `<button class="${c}" data-k="${key}" data-v="${x}" aria-label="${MWB[x]}">${MWB[x]}</button>`;}).join('')}</div></div>`;}).join('')}
+    ${done?`<div class="note">Chuỗi đáp án: <b>${e.q15.answers.join('-')}</b>${e.q15.note?' · '+esc(e.q15.note):''}</div>`:''}</div>`;
+  // Q16-17
+  e.long.forEach(l=>{
+    h += `<div class="q"><span class="num">${l.n}.</span>Chủ đề: <b>${esc(l.topic)}</b>`;
+    l.subs.forEach((s,j)=>{
+      const key='l'+l.n+'-'+j;
+      if(s.opts){
+        h += `<div style="margin-top:12px">${esc(s.q)}</div>${optBtns(key,s.opts,s.a,cur.orders[key])}`;
+      } else {
+        const v=S[key];
+        h += `<div style="margin-top:12px">${s.q?esc(s.q):'Ý '+(j+1)+' (tài liệu chỉ ghi đáp án)'}</div>
+          <div class="opts">${v==null&&!done?`<button data-k="${key}" data-v="show">Bấm để xem đáp án, rồi tự chấm</button>`:
+          `<div><mark>${esc(s.ans)}</mark></div>${v==='show'?`<div class="mwb"><button data-k="${key}" data-v="yes">Mình nhớ đúng</button><button data-k="${key}" data-v="no">Mình quên</button></div>`:`<div class="small">${v==='yes'?'<span class="ok">Tự chấm: nhớ</span>':'<span class="bad">Tự chấm: quên</span>'}</div>`}`}</div>`;
+      }
+    });
+    h += `</div>`;
+  });
+  if(id==='M3') h += `<div class="q"><span class="num">+</span>Chủ đề phụ trong đề mới 3: <b>${esc(D.extra[0].topic)}</b><ul>${D.extra[0].answers.map(a=>`<li><mark>${esc(a)}</mark></li>`).join('')}</ul></div>`;
+  const sc = score(e);
+  h += `<div class="score"><div>${done?`<b>${sc}/${TOTAL}</b> điểm`:`Đã trả lời ${Object.keys(S).length} ý`}</div>
+    ${done?`<button class="pri" id="again">Làm lại đề này</button>`:`<button class="pri" id="submit">Nộp bài & chấm điểm</button>`}</div>`;
+  return h;
+}
+function itemsOf(e){ // [id, correct?] for scoring
+  const S=cur.sel, r=[];
+  e.p1.forEach(q=>r.push([e.id+'-'+q.n, S['p'+q.n]===q.a]));
+  for(let i=0;i<4;i++) r.push([e.id+'-14-'+i, S['q14-'+i]===i]);
+  e.q15.answers.forEach((a,i)=>r.push([e.id+'-15-'+i, S['q15-'+i]===a]));
+  e.long.forEach(l=>l.subs.forEach((s,j)=>r.push([e.id+'-'+l.n+'-'+j, s.opts? S['l'+l.n+'-'+j]===s.a : S['l'+l.n+'-'+j]==='yes'])));
+  return r;
+}
+const score = e => itemsOf(e).filter(x=>x[1]).length;
+function submit(){
+  const e = byId[cur.id];
+  cur.done = true;
+  itemsOf(e).forEach(([id,ok])=>markWrong(id,!ok));
+  const s = score(e);
+  if(best[e.id]==null || s>best[e.id]){ best[e.id]=s; store.set('best',best); }
+  render(); figs();
+  document.querySelector('.score')?.scrollIntoView({block:'end'});
+}
+
+/* ---------- Duplicates ---------- */
+function viewDup(){
+  const card = g => {
+    const same = !g.kind.startsWith('sim');
+    return `<div class="grp"><span class="tag ${same?'':'sim'}">${same?'Trùng y hệt':'Gần giống – dễ nhầm'}</span><b>${esc(g.title)}</b>
+      <ul>${g.refs.map(([id,n])=>{ const t=refText(id,n); return `<li><a href="#de-${id}">${esc(exName(id))} · câu ${n}</a>: ${esc(t.q)} → <mark>${esc(t.a)}</mark></li>`;}).join('')}</ul>
+      <div class="note"><b>Cách nhớ:</b> ${esc(g.tip)}</div></div>`;
+  };
+  const same = D.groups.filter(g=>!g.kind.startsWith('sim')), sim = D.groups.filter(g=>g.kind.startsWith('sim'));
+  return `<h2>Câu trùng giữa các đề</h2>
+   <p class="small">Học nhóm này trước: một lần nhớ là ăn điểm ở nhiều đề.</p>
+   <div class="cols">${same.map(card).join('')}</div>
+   <h2 style="margin-top:34px">Câu hỏi gần giống nhưng đáp án khác</h2>
+   <p class="small">Đây là chỗ dễ mất điểm nhất: câu hỏi na ná nhau, phải nhìn phương án hoặc chi tiết trong câu hỏi để phân biệt.</p>
+   <div class="cols">${sim.map(card).join('')}</div>`;
+}
+
+/* ---------- Cheat sheet ---------- */
+function viewSheet(){
+  return `<h2>Học nhanh đáp án</h2>
+   <div class="bar"><input type="search" id="q" placeholder="Tìm từ khoá: eggs, train, park, beauty…" value="${esc(sheetQ)}"></div>
+   <div class="cols" id="sheets">${sheetHTML()}</div>`;
+}
+let sheetQ = '';
+function sheetHTML(){
+  const q = sheetQ.trim().toLowerCase();
+  const hit = s => !q || s.toLowerCase().includes(q);
+  return D.exams.map(e=>{
+    const p1 = e.p1.filter(x=>hit(x.q+' '+x.opts[x.a]));
+    const l14 = hit(e.q14.topic+' '+e.q14.answers.join(' '));
+    const l15 = hit(e.q15.topic+' '+e.q15.statements.join(' '));
+    const ll = e.long.filter(l=>hit(l.topic+' '+l.subs.map(s=>(s.q||'')+' '+longAns(s)).join(' ')));
+    if(!p1.length && !l14 && !l15 && !ll.length) return '';
+    return `<div class="sheet"><h3><a href="#de-${e.id}">${esc(e.title)}</a></h3>
+      <ol>${p1.map(x=>`<li value="${x.n}"><span class="k">${esc(x.q)}</span> → <mark>${esc(x.opts[x.a])}</mark></li>`).join('')}
+      ${l14?`<li value="14"><span class="k">${esc(e.q14.topic)}:</span> ${e.q14.answers.map((a,i)=>`<b>${LET[i]}</b> ${esc(a)}`).join(' · ')}</li>`:''}
+      ${l15?`<li value="15"><span class="k">${esc(e.q15.topic)}:</span> <span class="pat">${e.q15.answers.join('')}</span><br>${e.q15.statements.map((s,i)=>`<span class="small">${esc(s)} – <b>${MWB[e.q15.answers[i]]}</b></span>`).join('<br>')}</li>`:''}
+      ${ll.map(l=>`<li value="${l.n}"><span class="k">${esc(l.topic)}:</span> ${l.subs.map(s=>`<mark>${esc(longAns(s))}</mark>`).join(' + ')}</li>`).join('')}
+      </ol></div>`;
+  }).join('') || '<p>Không tìm thấy.</p>';
+}
+
+/* ---------- Flashcards ---------- */
+function allCards(){
+  const c=[];
+  D.exams.forEach(e=>{
+    e.p1.forEach(q=>c.push({id:e.id+'-'+q.n, src:e.title+' · câu '+q.n, front:q.q, hint:q.opts.join(' / '), back:q.opts[q.a]}));
+    e.q14.answers.forEach((a,i)=>c.push({id:e.id+'-14-'+i, src:e.title+' · câu 14', front:'Câu 14 – '+e.q14.topic+': Person '+LET[i]+' ?', hint:shuffle(e.q14.answers).join(' / '), back:a}));
+    e.q15.statements.forEach((s,i)=>c.push({id:e.id+'-15-'+i, src:e.title+' · câu 15 ('+e.q15.topic+')', front:s, hint:'Man / Woman / Both', back:MWB[e.q15.answers[i]]}));
+    e.long.forEach(l=>l.subs.forEach((s,j)=>c.push({id:e.id+'-'+l.n+'-'+j, src:e.title+' · câu '+l.n, front:l.topic+(s.q?' – '+s.q:' – ý '+(j+1)), hint:s.opts?s.opts.join(' / '):'', back:longAns(s)})));
+  });
+  return c;
+}
+const CARDS = allCards();
+let fc = {mode: store.get('fmode','wrong'), deck:[], i:0, show:false, known:0};
+function buildDeck(){
+  let d = CARDS;
+  if(fc.mode==='wrong') d = CARDS.filter(c=>wrong[c.id]);
+  else if(fc.mode==='p1') d = CARDS.filter(c=>/-\d+$/.test(c.id) && +c.id.split('-')[1]<=13);
+  else if(fc.mode==='p15') d = CARDS.filter(c=>c.id.includes('-15-'));
+  else if(fc.mode==='long') d = CARDS.filter(c=>/-1[67]-/.test(c.id));
+  else if(fc.mode==='dup'){ const ids=new Set(); D.groups.forEach(g=>g.refs.forEach(([e,n])=>ids.add(e+'-'+n))); d = CARDS.filter(c=>ids.has(c.id.split('-').slice(0,2).join('-'))); }
+  fc.deck = shuffle(d); fc.i=0; fc.show=false; fc.known=0;
+}
+function viewFlash(){
+  if(!fc.deck.length && fc.i===0) buildDeck();
+  const modes=[['wrong','Câu đang sai ('+Object.keys(wrong).length+')'],['dup','Câu trùng'],['p1','Câu 1–13'],['p15','Câu 15'],['long','Câu 16–17'],['all','Tất cả']];
+  const c = fc.deck[fc.i];
+  let body;
+  if(!fc.deck.length) body = `<div class="front">${fc.mode==='wrong'?'Chưa có câu sai nào. Làm một đề rồi quay lại, hoặc chọn bộ thẻ khác.':'Bộ thẻ trống.'}</div>`;
+  else if(!c) body = `<div class="front">Xong ${fc.deck.length} thẻ · nhớ ${fc.known}.</div><div class="fbtn"><button class="pri" id="fagain">Trộn lại và học tiếp</button></div>`;
+  else body = `<div class="small">${fc.i+1}/${fc.deck.length} · ${esc(c.src)}</div>
+     <div class="front">${esc(c.front)}</div>
+     ${c.hint?`<div class="small">${esc(c.hint)}</div>`:''}
+     ${fc.show?`<div class="ans"><mark>${esc(c.back)}</mark></div>
+       <div class="fbtn"><button class="pri" id="fyes">Nhớ rồi</button><button id="fno">Chưa nhớ</button></div>`:
+       `<div class="fbtn"><button class="pri" id="fshow">Xem đáp án (Space)</button></div>`}`;
+  return `<h2>Flashcard</h2>
+   <div class="bar">${modes.map(([k,t])=>`<button data-fm="${k}" class="${fc.mode===k?'pri':''}">${esc(t)}</button>`).join('')}</div>
+   <div class="flash">${body}</div>
+   <p class="small" style="text-align:center">Phím tắt: Space = lật thẻ · 1 = nhớ · 2 = chưa nhớ. Thẻ "chưa nhớ" được đưa vào bộ "Câu đang sai".</p>`;
+}
+
+/* ---------- Tips ---------- */
+function viewTips(){
+  const pos = D.pos, tot = pos.A+pos.B+pos.C;
+  const bars = (rows, max) => rows.map(([l,v,hl])=>`<div class="hbar"><span>${esc(l)}</span><div><i class="${hl?'hl':''}" style="width:${v/max*100}%"></i></div><b>${v}</b></div>`).join('');
+  return `<h2>Lộ trình học nhanh 15 đề</h2>
+  <div class="steps">
+   <div><b>Bước 1 · 30 phút</b>Học tab <a href="#trung" style="color:#fff">Câu trùng</a>: 12 nhóm trùng y hệt + các cặp dễ nhầm. Nhớ một lần, ăn điểm nhiều đề.</div>
+   <div><b>Bước 2 · mỗi tối 3 đề</b>Đọc tab Học nhanh theo đề, rồi làm đề đó với chế độ <i>trộn A/B/C</i>. Mục tiêu 23/25 trở lên.</div>
+   <div><b>Bước 3 · trước ngày thi</b>Flashcard bộ "Câu đang sai" đến khi trống, rồi học thuộc chuỗi câu 15 (VD: WBMM).</div>
+  </div>
+  <div class="tips" style="margin-top:30px">
+   <div class="tip"><h3>1. Nhớ nội dung, đừng nhớ chữ cái</h3>
+    <p>Trong đề thật thứ tự A/B/C có thể bị đảo. Cách học là nhớ cặp <b>từ khoá câu hỏi → đáp án</b>: "eggs → 1.50", "train công tác → 9.15", "new song → the words". Web mặc định trộn thứ tự để luyện đúng kiểu này.</p></div>
+   <div class="tip"><h3>2. Câu hỏi có số: quên thì chọn số ở giữa</h3>
+    <p>Trong 42 câu mà cả 3 phương án đều là số (giá, giờ, phút…), đáp án là số ở giữa ${D.numStats.MID} lần, gần gấp đôi mức may rủi (khoảng 14/42).</p>
+    ${bars([['Số ở giữa',D.numStats.MID,1],['Số nhỏ nhất',D.numStats.MIN],['Số lớn nhất',D.numStats.MAX]],42)}
+    <p class="small">Ngoại lệ đáng nhớ: có chữ "delayed" → giờ muộn nhất (9.30); "how many days new job" → 3 days; dân số làng → 10.000.</p></div>
+   <div class="tip"><h3>3. Câu 1–13: đáp án thường là phương án "lạ" hoặc có chữ "new"</h3>
+    <p>Những đáp án lặp lại nhiều đề là các chi tiết khác thường: <mark>a large stone</mark>, <mark>the words</mark>, <mark>request a transfer</mark>, <mark>new shopping mall/centre</mark>, <mark>park</mark> (3 lần), <mark>help people</mark> (2 lần), <mark>Tuesday</mark> (2 lần), <mark>5:30</mark> (2 lần). Câu hỏi "vì sao chọn nghề" luôn là <b>help people</b>.</p>
+    <p class="small">Vị trí đáp án trong tài liệu khá đều: A ${pos.A}, B ${pos.B}, C ${pos.C} trên ${tot} câu, nên không có chữ cái "an toàn" để đoán.</p></div>
+   <div class="tip"><h3>4. Câu 14: nghe câu sau chữ <i>but / however / personally / instead</i></h3>
+    <p>Trong lời thoại, người nói hay nhắc một ý <b>sai</b> trước rồi phủ định. VD đề 12, Person A: "I don't like quiet places such as <i>at home</i>… I go to the <b>coffee shop</b>". Đề 6, Person A chê việc cho đồ cũ, rồi mới nói <b>không dùng chất tẩy rửa</b>. Nhớ chủ đề → 4 ý theo thứ tự A-B-C-D, ví dụ Art: <b>xã hội – con cái – công việc – một mình</b>.</p>
+    <p>Chủ đề "Bảo vệ môi trường" có 2 bản khác nhau và "Học ở đâu" có 2 bản: nhìn các phương án để biết đang gặp bản nào (xem tab Câu trùng).</p></div>
+   <div class="tip"><h3>5. Câu 15: học thuộc chuỗi 4 chữ, và luật đổi vai</h3>
+    <p>Mỗi đề trong 15 đề đều có ít nhất một <b>Both</b>. Tổng cộng: Both ${D.q15.B}, Man ${D.q15.M}, Woman ${D.q15.W} trên 60 ý.</p>
+    ${bars([['Both',D.q15.B,1],['Man',D.q15.M],['Woman',D.q15.W]],60)}
+    <p>Dấu hiệu khi nghe: <i>"I agree / Exactly / You're right / I couldn't agree more / That's right"</i> → <b>Both</b>. <i>"I don't think so / Actually / But…"</i> → chỉ người đang nói.</p>
+    <p>Ghi chú trong tài liệu (đề mới 1, mới 3): chuỗi được tính khi <b>đàn ông nói trước</b>; nếu <b>phụ nữ nói trước</b> thì đổi Man↔Woman (Both giữ nguyên). VD Volunteers: B-M-W-M → B-W-M-W.</p></div>
+   <div class="tip"><h3>6. Câu 16–17: chọn câu "có chừng mực, trừu tượng"</h3>
+    <p>Đáp án đúng thường là ý khái quát, mềm: <i>depends on your situation</i>, <i>not always easily identified</i>, <i>more flexible</i>, <i>is changing</i>, <i>could have been more successful</i>. Phương án sai thường là chi tiết cụ thể hoặc cực đoan: <i>too expensive</i>, <i>should be banned</i>, <i>only online</i>, <i>all based on real events</i>, <i>same as 40 years ago</i>.</p>
+    <p class="small">Trong tài liệu, đáp án đúng nằm ở C chỉ ${D.longPos.C}/${D.longPos.A+D.longPos.B+D.longPos.C} lần (A ${D.longPos.A}, B ${D.longPos.B}), nhưng đề thật có thể đảo thứ tự nên đừng dựa vào đây.</p></div>
+   <div class="tip"><h3>7. Những chỗ tài liệu tự mâu thuẫn, nên hỏi lại giáo viên</h3>
+    <p>• Đề 1 câu 8: tô vàng <b>Tuesday</b> nhưng có dòng ghi chú "On Thursday morning".<br>
+    • Đề 12 câu 14: danh sách tô vàng (A home, B coffee shop, C park, D transport) lệch với lời thoại (A coffee shop, B park, C transport, D home). Web dùng theo lời thoại.<br>
+    • Đề 10 câu 14: chỉ tô vàng A–C, D (alone) suy từ lời thoại. Đề 10 câu 16: tài liệu chỉ có đáp án, các phương án sai bị gạch "X".<br>
+    • Đề mới 1–3 câu 16–17 chỉ có đáp án, không có câu hỏi nên web để dạng tự chấm.</p></div>
+  </div>`;
+}
+
+/* ---------- Router ---------- */
+function render(){
+  const h = location.hash.slice(1) || 'lam-de';
+  const tab = h.startsWith('de-') ? 'lam-de' : h;
+  document.querySelectorAll('#nav a').forEach(a=>a.classList.toggle('on', a.getAttribute('href')==='#'+tab));
+  const app = $('#app');
+  if(h.startsWith('de-') && byId[h.slice(3)]) app.innerHTML = viewExam(h.slice(3));
+  else if(h==='trung') app.innerHTML = viewDup();
+  else if(h==='hoc-nhanh') app.innerHTML = viewSheet();
+  else if(h==='flash') app.innerHTML = viewFlash();
+  else if(h==='meo') app.innerHTML = viewTips();
+  else app.innerHTML = viewList();
+}
+let lastHash = '';
+window.addEventListener('hashchange', ()=>{ const h=location.hash; if(h.startsWith('#de-') && (!cur || '#de-'+cur.id!==h)) cur=null; render(); if(h!==lastHash) window.scrollTo(0,0); lastHash=h; });
+
+const app = $('#app');
+app.addEventListener('click', ev=>{
+  const b = ev.target.closest('button'); if(!b) return;
+  if(b.dataset.k && cur && !cur.done){
+    let v = b.dataset.v; const k = b.dataset.k;
+    if(k.startsWith('p') || k.startsWith('l')) { if(v!=='show'&&v!=='yes'&&v!=='no') v=+v; }
+    if(cur.instant && cur.sel[k]!=null && (k.startsWith('p')||k.startsWith('q15')||(k.startsWith('l')&&typeof v==='number'))) return;
+    cur.sel[k]=v; const y=window.scrollY; render(); window.scrollTo(0,y); return;
+  }
+  if(b.id==='submit') return submit();
+  if(b.id==='again'||b.id==='reset'){ cur=null; render(); window.scrollTo(0,0); return; }
+  if(b.dataset.fm){ fc.mode=b.dataset.fm; store.set('fmode',fc.mode); buildDeck(); render(); return; }
+  if(b.id==='fshow'){ fc.show=true; render(); return; }
+  if(b.id==='fyes'||b.id==='fno'){ const c=fc.deck[fc.i]; markWrong(c.id, b.id==='fno'); if(b.id==='fyes') fc.known++; fc.i++; fc.show=false; render(); figs(); return; }
+  if(b.id==='fagain'){ buildDeck(); render(); return; }
+});
+app.addEventListener('change', ev=>{
+  const t = ev.target;
+  if(t.id==='shuf'){ store.set('shuf', t.checked); cur=null; render(); return; }
+  if(t.id==='inst'){ store.set('inst', t.checked); if(cur) cur.instant=t.checked; render(); return; }
+  if(t.dataset.k && cur && !cur.done){ cur.sel[t.dataset.k] = t.value===''? undefined : +t.value; if(t.value==='') delete cur.sel[t.dataset.k]; }
+});
+app.addEventListener('input', ev=>{ if(ev.target.id==='q'){ sheetQ = ev.target.value; $('#sheets').innerHTML = sheetHTML(); } });
+document.addEventListener('keydown', ev=>{
+  if(!location.hash.startsWith('#flash') || /INPUT|SELECT|TEXTAREA/.test(ev.target.tagName)) return;
+  const c = fc.deck[fc.i]; if(!c) return;
+  if(ev.key===' '){ ev.preventDefault(); if(!fc.show){ fc.show=true; render(); } }
+  else if(fc.show && (ev.key==='1'||ev.key==='2')){ markWrong(c.id, ev.key==='2'); if(ev.key==='1') fc.known++; fc.i++; fc.show=false; render(); figs(); }
+});
+figs(); render(); lastHash = location.hash;
+}
+</script>
+</body>
+</html>
