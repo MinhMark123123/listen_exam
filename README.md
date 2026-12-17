@@ -9,6 +9,6 @@ Web luyện đề Aptis gồm:
 - **Học nhanh**: đáp án rút gọn từng đề, có ô tìm kiếm.
 - **Flashcard**: tự lưu câu sai để ôn lại (Space lật thẻ, 1 nhớ, 2 chưa nhớ).
 - **Mẹo đoán nhanh**: quy luật rút ra từ 15 đề.
-- **Reading – 6 bộ** (Reading 5, 16, 17, 18, 19 và bộ kèm Listening 12): xếp từ, xếp câu, ghép người với ý, chọn tiêu đề đoạn, kèm mẹo học thuộc.
+- **Reading – 8 bộ** (Reading 5, 16–21 và bộ kèm Listening 12): xếp từ, xếp câu, ghép người với ý, chọn tiêu đề đoạn, kèm mẹo học thuộc.
 
-Toàn bộ là một file `index.html`, không cần cài đặt. Kết quả làm bài được lưu trong trình duyệt (localStorage).
+Toàn bộ là một file `index.html`, không cần cài đặt. Tiến trình (điểm, bài đang làm dở, câu sai) tự lưu trong trình duyệt. Tab **Lưu tiến trình** có mã sao lưu để chuyển sang máy khác.
